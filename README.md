@@ -53,4 +53,4 @@ pip install -r requirements.txt
 python app.py
 
 👨‍💻 Author
-Brijnath Mandal
+Prabhu Mija
